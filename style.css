@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: #ffffff;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.container input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.container input:focus {
+    border-color: #667eea;
+}
+
+.container button {
+    width: 100%;
+    padding: 10px;
+    background: #667eea;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.container button:hover {
+    background: #5563c1;
+}
+
+.container p,
+.container a {
+    text-align: center;
+    margin-top: 15px;
+    display: block;
+    color: #555;
+    text-decoration: none;
+}
+
+.container a:hover {
+    color: #667eea;
+}
+
+/* Dashboard */
+.dashboard {
+    text-align: center;
+}
+
+.dashboard h2 {
+    margin-bottom: 15px;
+}
+
+.dashboard p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.logout {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 8px 15px;
+    background: crimson;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.logout:hover {
+    background: darkred;
+}
